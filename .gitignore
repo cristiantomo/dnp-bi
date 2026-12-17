@@ -2,3 +2,18 @@
 __pycache__/
 *.pyc
 .streamlit/secrets.toml
+.DS_Store
+
+# Material de trabajo. La aplicación no lo lee.
+*.ipynb
+*.xlsx
+*.docx
+*.numbers
+text.txt
+Descripcion variables priorizacion(Hoja1).csv
+MANUAL_USUARIO.md
+fuentes_indicadores_adicionales.xlsx
+datos/result.csv
+datos/Municipio con ICEE menor a 95 por ciento.csv
+datos/copia Municipio con ICEE menor a 95 por ciento.csv
+datos/geo/*.meta.json
