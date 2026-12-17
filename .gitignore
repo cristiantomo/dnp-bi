@@ -8,6 +8,7 @@ __pycache__/
 *.ipynb
 *.xlsx
 *.docx
+!Manual de usuario - SIMPLE.docx
 *.numbers
 text.txt
 Descripcion variables priorizacion(Hoja1).csv
