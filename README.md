@@ -2,6 +2,8 @@
 
 Simulador de Priorización Municipal para la Energización. Muestra los municipios de Colombia, permite filtrarlos y calcula una priorización con el método TOPSIS.
 
+El diccionario de datos está en `datos/DICCIONARIO.md`. Describe las columnas del archivo de municipios y el archivo geográfico del mapa.
+
 ## Requisitos
 
 - Python 3.10 o superior.
